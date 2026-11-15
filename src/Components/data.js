@@ -1960,4 +1960,114 @@ export const PROJECTS = [
       "Building robust API layers interacting with GitHub's REST and GraphQL APIs with caching and error resilience.",
     ],
   },
+
+  {
+    id: 16,
+    slug: "h4code-development-agency",
+    name: "H4Code — Digital Agency Platform",
+    subtitle:
+      "A modern, high-converting digital agency landing page designed to present development services, UI/UX design, and digital architecture.",
+    desc: "A sleek, bilingual digital agency landing page designed to present H4Code's digital product development, web & mobile architecture, and UI/UX design services. Features an interactive collaboration roadmap, core agency value pillars, multi-language internationalization (Arabic, English, French), and responsive dark/light mode.",
+    overview:
+      "H4Code Development Agency is a client-facing digital showcase built to convert prospective clients and startups by demonstrating high-caliber web development and product design expertise. The platform features an engaging hero section with live status indicators, interactive service breakdowns (Web & UI/UX Design, Solutions & Digital Architecture), a transparent 3-step collaboration roadmap (Understanding & Planning, Start of Implementation, Delivery & Follow-Up), and core engineering pillars highlighting performance and craftsmanship. Built with modern frontend tooling, it delivers fluid micro-interactions, responsive bilingual typography with native Arabic RTL support, and adaptive theming.",
+    image: "/h4code.png",
+    images: [
+      "/h4code1.png",
+      "/h4code2.png",
+      "/h4code3.png",
+      "/h4code4.png",
+      "/h4code5.png",
+    ],
+    category: "Frontend",
+    date: "November 2026",
+    duration: "3 Weeks",
+    role: "Frontend Developer & UI/UX Designer",
+    status: "Completed",
+    preview: "https://h4code-agency.vercel.app/en",
+    github: "https://h4code-agency.vercel.app/en",
+    tech: {
+      frontend: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion",
+        "Lucide Icons",
+        "i18n (AR/EN/FR)",
+      ],
+      deployment: ["Vercel"],
+    },
+    features: [
+      {
+        title: "High-Conversion Hero & Availability Status",
+        description:
+          "Engaging introductory hero with dynamic 'Available to work' badge, direct consultation CTA, and contemporary typography.",
+      },
+      {
+        title: "Web & UI/UX Design Service Showcase",
+        description:
+          "Human-centric presentation of digital product design with interactive Figma live-collaboration mockup highlighting active cursors and design tokens.",
+      },
+      {
+        title: "Transparent 3-Step Development Roadmap",
+        description:
+          "Structured process visualization guiding clients through Understanding & Planning, Start of Implementation, and Delivery & Follow-Up.",
+      },
+      {
+        title: "Core Architectural & Business Pillars",
+        description:
+          "Interactive 3D-styled cards presenting agency principles: Business-First Architecture, Bespoke Craftsmanship, Obsessive Performance, and Transparent Collaboration.",
+      },
+      {
+        title: "Bilingual Internationalization (AR / EN / FR)",
+        description:
+          "Seamless localized routing across English, French, and Arabic with tailored Right-to-Left (RTL) typography hierarchy.",
+      },
+      {
+        title: "Responsive Dark / Light Adaptive Theming",
+        description:
+          "Tailored color palettes for both light and dark preferences with smooth transitions and high contrast accessibility.",
+      },
+    ],
+    architecture: {
+      frontend: [
+        "Next.js App Router Architecture",
+        "React & TypeScript Typings",
+        "Tailwind CSS Utility Design System",
+        "Framer Motion Hardware-Accelerated Animations",
+        "Next-Intl Multi-Language Routing",
+      ],
+      deployment: [
+        "Vercel Edge Network",
+        "Automated Git CI/CD Deployments",
+        "Optimized Web Vitals & Asset Compression",
+      ],
+    },
+    challenges: [
+      {
+        problem:
+          "Crafting an authoritative, modern agency brand identity that balances technical precision with engaging visual storytelling.",
+        solution:
+          "Designed customized UI mockups, interactive Figma canvas previews, and clean typography layouts that clearly communicate value proposition.",
+      },
+      {
+        problem:
+          "Maintaining layout consistency and smooth animations across both Left-to-Right (LTR) and Right-to-Left (RTL) language modes.",
+        solution:
+          "Utilized directional Tailwind logical properties, custom Arabic font pairings, and adaptive Framer Motion translation variants.",
+      },
+      {
+        problem:
+          "Ensuring fast initial paint and fluid 60fps animations across multi-section landing pages on mobile and desktop.",
+        solution:
+          "Implemented lazy loading for below-the-fold media, optimized SVG vectors, and applied CSS transform-based transitions.",
+      },
+    ],
+    learnings: [
+      "Structuring conversion-optimized landing pages for digital and software agencies.",
+      "Implementing multi-language (i18n) routing with RTL support in modern React frameworks.",
+      "Designing interactive service showcases and live-collaboration UI components.",
+      "Refining micro-interactions and dark/light theme switching with Tailwind CSS.",
+    ],
+  },
 ];

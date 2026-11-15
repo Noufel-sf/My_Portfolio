@@ -57,6 +57,12 @@ const SKILLS = [
 ];
 const PROJECTS = [
   {
+    name: "H4Code — Digital Agency Platform",
+    desc: "A high-converting landing page showcasing agency services, UI/UX design, and multilingual support",
+    date: "Nov 2026",
+    tag: "Agency",
+  },
+  {
     name: "Noor (نور) — Desktop Prayer & Dikr App",
     desc: "Offline cross-platform desktop application built with Electron 34, React 18, and Adhan.js",
     date: "Oct 2026",
