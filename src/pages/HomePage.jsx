@@ -57,6 +57,12 @@ const SKILLS = [
 ];
 const PROJECTS = [
   {
+    name: "Bawsala+ (البوصلة +) — Disaster Relief Platform",
+    desc: "Algerian humanitarian aid & disaster response platform with GIS mapping, convoy tracking, and Darija Voice AI",
+    date: "Nov 2026",
+    tag: "Logistics",
+  },
+  {
     name: "H4Code — Digital Agency Platform",
     desc: "A high-converting landing page showcasing agency services, UI/UX design, and multilingual support",
     date: "Nov 2026",

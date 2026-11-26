@@ -2070,4 +2070,141 @@ export const PROJECTS = [
       "Refining micro-interactions and dark/light theme switching with Tailwind CSS.",
     ],
   },
+
+  {
+    id: 17,
+    slug: "bawsala-disaster-relief",
+    name: "Bawsala+ (البوصلة +) — Disaster Relief & Humanitarian Logistics",
+    subtitle:
+      "A full-featured Algerian humanitarian aid, disaster response, and relief depot coordination platform built with Next.js 16, React 19, and Tailwind CSS v4.",
+    desc: "An Algerian disaster response and relief logistics platform designed for rapid field coordination during regional emergencies. Features live crisis GIS mapping, convoy tracking, volunteer training, Arabic/Darija Voice AI assistant, and an operations center with Family Aid QR verification.",
+    overview:
+      "Bawsala+ (البوصلة +) is an Algerian humanitarian aid, disaster response, and relief depot coordination platform engineered for rapid field deployment during regional crises such as forest fires across Mila, Jijel, Skikda, Béjaïa, Tizi Ouzou, Constantine, Sétif, and Algiers. Built with Next.js 16 (App Router), React 19, TypeScript, and Tailwind CSS v4, the system synchronizes citizens, volunteers, relief convoys, and warehouse operations within a unified RTL Arabic interface. It provides live GIS crisis mapping, convoy fleet telemetry, a Darija-enabled Voice AI assistant, and an administrative warehouse management center equipped with FIFO expiry tracking and tamper-resistant Family Aid QR verification.",
+    image: "/hack1.png",
+    images: [
+      "/hack1.png",
+      "/hack2.png",
+      "/hack3.png",
+      "/hack4.png",
+      "/hack5.png",
+    ],
+    category: "full Stack",
+    date: "November 2026",
+    duration: "1 Month",
+    role: "Full Stack Developer & System Architect",
+    status: "Completed",
+    preview: "https://bawsala.dz",
+    github: "https://github.com/Noufel-sf",
+    tech: {
+      frontend: [
+        "Next.js 16 (App Router)",
+        "React 19",
+        "TypeScript 5",
+        "Tailwind CSS v4",
+        "TanStack React Query v5",
+        "Zustand",
+        "Leaflet GIS",
+        "Web Speech API (STT/TTS)",
+        "next-themes (RTL Dark/Light)",
+        "Lucide Icons",
+      ],
+      backend: [
+        "Next.js API Route Handlers",
+        "Google Gemini Voice Query Engine",
+        "QR Code Verification Engine",
+        "Axios",
+      ],
+      database: [
+        "Offline-First Store",
+        "LocalStorage Cache Engine",
+        "Seed-Data Pipeline",
+      ],
+      deployment: [
+        "Vercel Edge Platform",
+        "Zero-Dependency Standalone Mode",
+      ],
+    },
+    features: [
+      {
+        title: "Live Crisis & Relief GIS Map (/map)",
+        description:
+          "Interactive Leaflet GIS map displaying real-time forest fire zones, regional emergency depots, and critical supply shortages categorized by wilaya.",
+      },
+      {
+        title: "Depots & Critical Needs Directory (/depots, /needs)",
+        description:
+          "Real-time warehouse occupancy tracking, GPS unloading coordinates, and urgency filters (Critical, High, Medium, Low) for swift triage.",
+      },
+      {
+        title: "Humanitarian Convoy Tracking (/convoys)",
+        description:
+          "Live route telemetry and fleet monitoring across Algeria's East-West Highway (A1) and national routes with checkpoint milestones.",
+      },
+      {
+        title: "Bawsala Voice AI Assistant (/voice-chat)",
+        description:
+          "Arabic & Algerian Darija voice crisis assistant using Web Speech API (STT/TTS) paired with Gemini Voice Query Engine and grounded offline fallback.",
+      },
+      {
+        title: "Family Aid QR Verification System (/admin/families)",
+        description:
+          "Registers affected families, generates unique Family Aid QR Cards, and cross-checks distribution logs across relief centers to eliminate duplicate claims.",
+      },
+      {
+        title: "Warehouse Operations & FIFO Expiry Tracking (/admin)",
+        description:
+          "Complete operations dashboard with shipment intake, depot capacity metrics, and automated FIFO expiry alerts for perishable food and medical supplies.",
+      },
+    ],
+    architecture: {
+      frontend: [
+        "Next.js 16 App Router & Server Components",
+        "React 19 Concurrent Rendering",
+        "Tailwind CSS v4 RTL Arabic Design System",
+        "Leaflet Map & GIS Rendering Layer",
+        "Zustand State Stores & React Query v5",
+      ],
+      backend: [
+        "Next.js Edge Route Handlers",
+        "Gemini Voice AI Query Proxy (/api/voice-chat)",
+        "Tamper-Proof QR Generation & Verification",
+      ],
+      database: [
+        "Deterministic Seed-Data Store (seed-data.ts)",
+        "Persistent Offline LocalStorage Sync",
+        "Zero-Cloud Standalone Architecture",
+      ],
+      deployment: [
+        "Vercel Edge Network",
+        "Edge Caching & Instant Standalone Launch",
+        "Field-Ready Mobile Optimization",
+      ],
+    },
+    challenges: [
+      {
+        problem:
+          "Ensuring total operational readiness and immediate demo capabilities in field environments with zero or unstable internet connectivity.",
+        solution:
+          "Engineered an offline-first default data mode (NEXT_PUBLIC_USE_DEFAULT_DATA=true) with comprehensive Algerian seed data and transparent LocalStorage persistence.",
+      },
+      {
+        problem:
+          "Supporting voice interaction for citizens and field volunteers speaking Algerian Darija and Arabic under stressful emergency conditions.",
+        solution:
+          "Integrated browser-native Web Speech API with context-grounded Gemini prompts and an offline emergency keyword fallback dictionary.",
+      },
+      {
+        problem:
+          "Preventing duplicate aid collection and fraud across disparate, rapidly organized relief distribution centers.",
+        solution:
+          "Developed a secure Family Aid QR Card system that validates family member quotas and timestamps previous distributions across all centers.",
+      },
+    ],
+    learnings: [
+      "Architecting mission-critical emergency response platforms with Next.js 16, React 19, and Tailwind CSS v4.",
+      "Developing seamless RTL Arabic UI/UX for fast decision-making during regional crises.",
+      "Building dual-mode applications capable of running standalone offline or connected to cloud backends.",
+      "Integrating conversational voice AI in Algerian Darija with Web Speech APIs.",
+    ],
+  },
 ];
