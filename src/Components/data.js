@@ -2207,4 +2207,136 @@ export const PROJECTS = [
       "Integrating conversational voice AI in Algerian Darija with Web Speech APIs.",
     ],
   },
+
+  {
+    id: 18,
+    slug: "life-os-desktop-productivity-rpg",
+    name: "LIFE OS — Desktop Productivity RPG",
+    subtitle:
+      "Make progress your favorite game. A cross-platform desktop productivity RPG built with Electron, React, TypeScript, SQLite, and Prisma ORM.",
+    desc: "A cross-platform desktop productivity application bridging personal organization and meaningful RPG gamification without SaaS bloat or cloud lock-in. Features a retro-vaporwave arcade interface, transactional XP engine, 10-pillar Wheel of Life, floating Pomodoro Cyberdeck HUD, and zero-asset Web Audio synthesizers.",
+    overview:
+      "LIFE OS is a local-first, cross-platform desktop productivity application designed to bridge personal organization and meaningful RPG gamification without SaaS bloat or cloud lock-in. Built with a retro-vaporwave arcade interface, it helps users structure long-term goals into daily missions, track habits without punitive streak mechanics, balance life priorities via an interactive 10-pillar Wheel of Life (عجلة حياتي), and enter distraction-free deep work sprints using a floating always-on-top Pomodoro Cyberdeck and zero-asset Web Audio synthesizers.",
+    image: "/hb1.png",
+    images: [
+      "/hb1.png",
+      "/hb2.png",
+      "/hb3.png",
+      "/hb4.png",
+      "/hb5.png",
+    ],
+    category: "Desktop App",
+    date: "December 2026",
+    duration: "1 Month",
+    role: "Desktop & Full Stack Developer",
+    status: "Completed",
+    preview: "https://github.com/Noufel-sf/levelup-life",
+    github: "https://github.com/Noufel-sf/levelup-life",
+    tech: {
+      frontend: [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite",
+        "Recharts",
+        "Web Audio API",
+      ],
+      backend: [
+        "Electron",
+        "Electron IPC",
+        "Prisma ORM",
+        "Zod",
+      ],
+      database: [
+        "SQLite",
+        "Local-First JSON Data Vault",
+      ],
+      deployment: [
+        "Windows .exe / NSIS Installer",
+        "Cross-Platform Desktop Packaging",
+        "GitHub Releases",
+      ],
+    },
+    features: [
+      {
+        title: "Command Dashboard & Time-Blocked Planner",
+        description:
+          "Synchronizes daily missions, weekly workload balancing, and calendar time-blocks with real-time completion telemetry and Ctrl+K command palette.",
+      },
+      {
+        title: "RPG Progression Engine",
+        description:
+          "Transactional XP system (XPTransaction) with progressive leveling, 6 trackable character attributes (Knowledge, Focus, Discipline, Health, Creativity, Social), unlockable achievement trophies, and 8 customizable pixel avatar classes.",
+      },
+      {
+        title: "Wheel of Life (عجلة حياتي)",
+        description:
+          "Interactive 10-pillar polar SVG chart for evaluating life balance, selecting top 3 sprint priorities, and defining next action steps.",
+      },
+      {
+        title: "Pomodoro Cyberdeck & Floating Mini HUD",
+        description:
+          "Built-in focus timer (25m, 45m, 60m) that pops out into a frameless, draggable, always-on-top mini HUD over other applications.",
+      },
+      {
+        title: "Offline Web Audio Synthesizers",
+        description:
+          "Zero-asset Cyber Rain Deck (synthesizing pink/brown noise rain, thunder swells, and analog pads with a live spectrum visualizer) plus an 8-bit Chiptune FX Engine for UI feedback.",
+      },
+      {
+        title: "Local-First Persistence & Data Vault",
+        description:
+          "Secure Electron IPC architecture (contextIsolation: true, nodeIntegration: false) backed by SQLite + Prisma ORM, JSON Data Vault backup/restore, and standalone Windows .exe / NSIS installer packaging.",
+      },
+    ],
+    architecture: {
+      frontend: [
+        "React & TypeScript SPA",
+        "Tailwind CSS Retro-Vaporwave Design System",
+        "Recharts Telemetry & Custom Polar SVG Charts",
+        "Web Audio API Procedural Sound Engine",
+      ],
+      backend: [
+        "Electron Main & Preload Process",
+        "Secure IPC Bridge (contextIsolation: true, nodeIntegration: false)",
+        "Prisma ORM & Zod Schema Validation",
+      ],
+      database: [
+        "Local SQLite Database",
+        "Transactional XP Ledger (XPTransaction)",
+        "JSON Data Vault Export / Restore",
+      ],
+      deployment: [
+        "Windows .exe / NSIS Installer Packaging",
+        "100% Offline Local-First Execution",
+        "GitHub Open-Source Distribution",
+      ],
+    },
+    challenges: [
+      {
+        problem:
+          "Generating rich ambient focus soundscapes and 8-bit retro UI feedback without bloating the desktop bundle with large audio files.",
+        solution:
+          "Built zero-asset procedural Web Audio API synthesizers for pink/brown noise rain, thunder swells, analog pads, and chiptune FX with a live spectrum visualizer.",
+      },
+      {
+        problem:
+          "Maintaining strict Electron security while exposing local SQLite/Prisma persistence and frameless always-on-top window controls.",
+        solution:
+          "Enforced contextIsolation: true and nodeIntegration: false, routing all database queries and floating HUD actions through Zod-validated Electron IPC channels.",
+      },
+      {
+        problem:
+          "Designing habit and goal progression that keeps users motivated without punitive streak resets that cause burnout.",
+        solution:
+          "Implemented a transactional XP progression engine across 6 character attributes paired with a 10-pillar Wheel of Life sprint planner.",
+      },
+    ],
+    learnings: [
+      "Architecting secure, local-first Electron desktop applications with SQLite and Prisma ORM.",
+      "Synthesizing procedural ambient audio and chiptune sound effects using the Web Audio API.",
+      "Building frameless, always-on-top floating HUD windows synchronized via Electron IPC.",
+      "Designing non-punitive RPG progression mechanics and interactive polar SVG visualizations.",
+    ],
+  },
 ];
