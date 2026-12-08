@@ -2,7 +2,7 @@ import { useState, useRef } from "react";
 import { AnimatePresence, motion, useInView } from "framer-motion";
 import SEO from "../Components/Seo";
 import { PROJECTS } from "../Components/data";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 // ── ICONS ────────────────────────────────────────────────────────────────────
 const Icon = ({ d, size = 20 }) => (
@@ -96,19 +96,17 @@ const Badge = ({ children, muted }) =>
 // ── PROJECT CARD ─────────────────────────────────────────────────────────────
 function ProjectCard({ project, featured = false }) {
   const [isHovered, setIsHovered] = useState(false);
+  const navigate = useNavigate();
   const techList = getProjectTechList(project);
   const projectImg = project.image || project.img;
   const projectDesc = project.desc || project.description || project.subtitle;
   const previewUrl = project.preview || project.live || project.github;
 
   return (
-    <Link
-    to={`/projectdetailspage/${project.id}`}
-    className="block"
-  >
     <Card className={featured ? "sm:col-span-2" : ""}>
       <div
-        className="group relative h-full"
+        className="group relative h-full flex flex-col cursor-pointer"
+        onClick={() => navigate(`/projectdetailspage/${project.id}`)}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
@@ -188,7 +186,7 @@ function ProjectCard({ project, featured = false }) {
         </div>
 
         {/* Content */}
-        <div className="p-5">
+        <div className="p-5 flex-1 flex flex-col">
           <div className="flex items-center gap-2 mb-2 flex-wrap">
             <Badge>{project.category}</Badge>
             {project.notice && (
@@ -229,7 +227,7 @@ function ProjectCard({ project, featured = false }) {
           </div>
 
           {/* Action Links */}
-          <div className="flex items-center gap-3 pt-3 border-t border-[#1a1a1a]">
+          <div className="flex items-center gap-3 pt-3 mt-auto border-t border-[#1a1a1a] flex-wrap">
             {previewUrl && (
               <>
                 <a
@@ -241,7 +239,7 @@ function ProjectCard({ project, featured = false }) {
                 >
                   Live Site <ArrowSvg size={12} />
                 </a>
-                <span className="text-neutral-800">•</span>
+                {project.github && <span className="text-neutral-800">•</span>}
               </>
             )}
             {project.github && (
@@ -255,11 +253,17 @@ function ProjectCard({ project, featured = false }) {
                 Code <ArrowSvg size={12} />
               </a>
             )}
+            <Link
+              to={`/projectdetailspage/${project.id}`}
+              onClick={(e) => e.stopPropagation()}
+              className="ml-auto inline-flex items-center gap-1.5 bg-[#7A93A8]/15 hover:bg-[#7A93A8] text-[#7A93A8] hover:text-white border border-[#7A93A8]/30 px-3 py-1.5 rounded-lg font-mono text-[11px] font-semibold tracking-wider transition-all duration-200"
+            >
+              Case Study <ArrowSvg size={12} />
+            </Link>
           </div>
         </div>
       </div>
     </Card>
-    </Link>
   );
 }
 
