@@ -194,6 +194,8 @@ export default function HeroProjectDetails({ project }) {
                   <img
                     src={imgSrc}
                     alt={`${project.name} preview ${idx + 1}`}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#080808]/60 via-transparent to-transparent opacity-60 pointer-events-none" />

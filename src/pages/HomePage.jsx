@@ -1280,6 +1280,8 @@ export default function HomePage() {
                       <img
                         src="/rockay2.PNG"
                         alt="Rockay Chabab Association Activities and Team"
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover transition-transform duration-500 group-hover/img:scale-105"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#0d0d0d] via-transparent to-transparent opacity-75" />
