@@ -2093,7 +2093,7 @@ export const PROJECTS = [
     duration: "1 Month",
     role: "Full Stack Developer & System Architect",
     status: "Completed",
-    preview: "https://bawsala.dz",
+    preview: "https://bawsalaplus.vercel.app/",
     github: "https://github.com/Noufel-sf",
     tech: {
       frontend: [
