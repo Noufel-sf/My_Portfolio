@@ -35,69 +35,87 @@ const ArrowSvg = ({ size = 14 }) => (
 );
 // ── DATA ─────────────────────────────────────────────────────────────────────
 const SKILLS = [
-  "JavaScript",
+  "JavaScript (ES6+)",
   "TypeScript",
-  "React js",
+  "React",
   "Next.js",
   "Node.js",
-  "Express.js",
-  "Rest APIs",
-  "jest",
-  "mysql",
   "NestJS",
-  "MongoDB",
-  "PostgreSQL",
-  "React Native",
-  "Tailwind CSS",
+  "Express.js",
+  "REST APIs",
   "GraphQL",
-  "Docker",
+  "Socket.IO",
+  "PostgreSQL",
+  "MongoDB",
+  "MySQL",
   "Redis",
   "Prisma",
+  "Drizzle",
+  "Mongoose",
+  "Tailwind CSS",
+  "Framer Motion",
+  "GSAP",
+  "React Native",
+  "Flutter",
+  "Electron",
+  "JWT & OAuth2",
+  "Docker",
+  "Jest",
   "Git",
+  "OOP & SOLID",
+  "Design Patterns",
+  "C",
+  "Java",
+  "Dart",
+  "PHP",
 ];
 const PROJECTS = [
   {
+    id: 9,
+    name: "Full Stack E-Commerce & Job Matching Platform",
+    desc: "E-commerce and job matching platform built with Next.js, TypeScript, PostgreSQL, Spring Boot, and Cloudinary",
+    date: "2026",
+    tag: "Next.js",
+  },
+  {
+    id: 17,
     name: "Bawsala+ (البوصلة +) — Disaster Relief Platform",
-    desc: "Algerian humanitarian aid & disaster response platform with GIS mapping, convoy tracking, and Darija Voice AI",
-    date: "Nov 2026",
-    tag: "Logistics",
+    desc: "Algerian humanitarian aid & disaster relief platform with GIS mapping, convoy tracking, and Darija Voice AI",
+    date: "2026",
+    tag: "Next.js / TS",
   },
   {
-    name: "H4Code — Digital Agency Platform",
-    desc: "A high-converting landing page showcasing agency services, UI/UX design, and multilingual support",
-    date: "Nov 2026",
-    tag: "Agency",
+    id: 2,
+    name: "Library Management System API",
+    desc: "Modular REST API with NestJS, TypeScript, JWT authentication, Redis caching, and Jest testing",
+    date: "2026",
+    tag: "NestJS",
   },
   {
-    name: "Noor (نور) — Desktop Prayer & Dikr App",
-    desc: "Offline cross-platform desktop application built with Electron 34, React 18, and Adhan.js",
-    date: "Oct 2026",
-    tag: "Desktop",
+    id: 1,
+    name: "Association Management Platform (Rokay Chabab)",
+    desc: "Full-stack MERN platform with member management, event publishing, and registration workflows",
+    date: "2026",
+    tag: "MERN Stack",
   },
   {
-    name: "Full stack Ecommerce project",
-    desc: "A solution for stores to turn thier work online",
-    date: "Oct 2026",
-    tag: "B2B",
-  },
-  {
-    name: "Association club website",
-    desc: "A landing pages for a club website to facilate registerations and organizing human resources",
-    date: "2024",
-    tag: "Community",
+    id: 14,
+    name: "Noor (نور) — Desktop Prayer & Daily Dikr Companion",
+    desc: "100% offline cross-platform desktop app built with Electron 34, React 18, Adhan.js, and Web Audio API",
+    date: "2026",
+    tag: "Electron / React",
   },
 ];
 const EDUCATION = [
   {
-    name: "Bachlor degree",
-    school: "Abd el hamid mehri constantine 2",
-    year: "present",
+    name: "Bachelor's Degree in Computer Science",
+    school: "Abdelhamid Mehri Constantine 2 University",
+    year: "2023 – Present",
     primary: true,
   },
-
   {
-    name: "Agile scrum Certificate",
-    school: "simplilearn",
+    name: "Agile Scrum Certificate",
+    school: "Simplilearn",
     year: "2025",
     primary: false,
   },
@@ -109,6 +127,11 @@ const ACHIEVEMENTS = [
     desc: "Won first place in a hackathon and qualified for the next stage, representing Mila in the following round.",
   },
   {
+    title: "East Qualifications Hackathon – 4th Place",
+    year: "2026",
+    desc: "Placed 4th out of 24 competing teams in the East regional qualifications hackathon with the Bawsala+ disaster relief and humanitarian logistics platform.",
+  },
+  {
     title: "Web Expo Hackathon – 4th Place",
     year: "2026",
     desc: "Worked as part of a team that placed 4th out of 11 teams and 2nd in the E-Tourism track with a smart hiking platform.",
@@ -116,17 +139,38 @@ const ACHIEVEMENTS = [
 ];
 const EXPERIENCE = [
   {
-    role: "Mern Stack Developer",
-    company: "freelence",
-    period: "2024 – Present",
-    desc: "Building scalable APIs and responsive UIs with React.js & express JS.",
+    role: "Full Stack Developer",
+    company: "Production & Client Systems",
+    period: "2026 – Present",
+    desc: "Engineering scalable, production-oriented web applications with structured backend architectures, relational databases, and caching. Stack: Next.js, NestJS, TypeScript, PostgreSQL, Prisma, Drizzle, Redis.",
     current: true,
   },
   {
-    role: "Frontend Developer",
-    company: "Freelance",
-    period: "2024 – 2026",
-    desc: "Delivered 5+ client projects with React js, Next js TailwindCss, and modern tooling.",
+    role: "Hackathon Winner & Participant",
+    company: "3 Competitive Hackathons",
+    period: "2025 – 2026",
+    desc: "Competed across 3 hackathons (1st Place Winner, East Qualifications 4th/24, Web Expo 4th/11 & 2nd in E-Tourism) to design and ship functional MVPs under tight deadlines.",
+    current: false,
+  },
+  {
+    role: "MERN Stack Developer",
+    company: "Full-Stack Web Applications",
+    period: "2025",
+    desc: "Developed full-stack web applications, RESTful APIs, and authentication workflows across client and server. Stack: MongoDB, Express.js, React, Node.js.",
+    current: false,
+  },
+  {
+    role: "Front-End Developer",
+    company: "Modern Component Architectures",
+    period: "2025",
+    desc: "Built responsive, interactive, and performance-focused user interfaces with React, Next.js, TypeScript, Tailwind CSS, Framer Motion, and GSAP.",
+    current: false,
+  },
+  {
+    role: "Programming Fundamentals",
+    company: "Core CS & Algorithms",
+    period: "2024",
+    desc: "Built a strong foundation in web fundamentals, algorithmic thinking, problem-solving, and object-oriented programming concepts. Focus: HTML, CSS, JavaScript, C, Algorithms, OOP.",
     current: false,
   },
 ];
@@ -357,7 +401,7 @@ const TECH_STACK_ROW_2 = [
     ),
   },
   {
-    name:"java script",
+    name: "JavaScript",
     category: "Language",
     icon: (
       <svg viewBox="0 0 24 24" width="26" height="26" fill="#f7df1e" stroke="#2D3748" strokeWidth="1.5">
@@ -442,20 +486,20 @@ const GITHUB_LEVEL_COLORS = [
 // ── 3D EVOLVING SKILLS BOOKS DATA ───────────────────────────────────────────
 const EVOLVING_SKILLS_BOOKS = [
   {
-    title: "LEETCODE",
-    badge: "DSA",
+    title: "ARCHITECTURE",
+    badge: "SYS",
     gradient: "from-[#C94A4A] via-[#B83E3E] to-[#8E2828]",
     border: "border-[#E86C6C]/40",
     badgeStyle: "bg-white/15 border-white/30 text-white",
-    desc: "Problem Solving, Data Structures & Algorithm Optimization",
+    desc: "OOP, SOLID Principles, Design Patterns, System & Database Design",
   },
   {
-    title: "FRONTEND",
-    badge: "UI",
+    title: "UI / UX",
+    badge: "UX",
     gradient: "from-[#2E8B9E] via-[#247585] to-[#17525E]",
     border: "border-[#4AB8CE]/40",
     badgeStyle: "bg-white/15 border-white/30 text-white",
-    desc: "React 19, Next.js 15, Tailwind, Framer Motion & Responsive Design",
+    desc: "UI/UX Fundamentals, React, Next.js, Tailwind, Framer Motion & GSAP",
   },
   {
     title: "BACKEND",
@@ -463,15 +507,15 @@ const EVOLVING_SKILLS_BOOKS = [
     gradient: "from-[#D49E35] via-[#BA8624] to-[#8C6314]",
     border: "border-[#E5B552]/40",
     badgeStyle: "bg-white/15 border-white/30 text-white",
-    desc: "Node.js, Express, PostgreSQL, NestJS, REST APIs & Redis Caching",
+    desc: "Node.js, NestJS, PostgreSQL, Prisma, Drizzle, Redis & JWT/OAuth2",
   },
   {
     title: "AI / ML",
-    badge: "AI",
+    badge: "ML",
     gradient: "from-[#5A9474] via-[#4A7F62] to-[#335B44]",
     border: "border-[#7CB997]/40",
     badgeStyle: "bg-white/15 border-white/30 text-white",
-    desc: "RAG Pipelines, Gemini API Function Calling & Vector Store Embeddings",
+    desc: "AI & Python Fundamentals, Machine Learning, RAG & Gemini API",
   },
 ];
 
@@ -484,7 +528,7 @@ export default function HomePage() {
     <>
       <SEO
         title="Home"
-        description="Nasri Noufel Seif El Islam portfolio: Full Stack Developer specializing in React, Next.js, Node.js, and scalable web applications."
+        description="Nasri Noufel Seif El Islam portfolio: Software Engineer & Full Stack Developer specializing in React, Next.js, TypeScript, NestJS, Node.js, and scalable web applications."
         url="/"
       />
       <div
@@ -512,6 +556,9 @@ export default function HomePage() {
                     <span className="w-1.5 h-1.5 rounded-full bg-[#7A93A8] pulse inline-block" />
                     Available for work
                   </span>
+                  <span className="inline-flex items-center gap-1.5 bg-[#161616] border border-[#262626] rounded-full px-3 py-1 font-mono text-[10px] tracking-wider text-neutral-400">
+                    Mila, Algeria
+                  </span>
                 </div>
 
                 <h1
@@ -522,8 +569,8 @@ export default function HomePage() {
                   }}
                 >
                   Hi, I'm{" "}
-                  <span className=" text-white px-2 capitalize rounded">
-                    Nasri noufel seif el islam
+                  <span className=" text-white px-2 rounded">
+                    Nasri Noufel Seif El Islam
                   </span>
                 </h1>
 
@@ -531,18 +578,19 @@ export default function HomePage() {
                   className="text-neutral-500 leading-relaxed mb-3 max-w-lg"
                   style={{ fontSize: "clamp(.9rem,1.8vw,1.05rem)" }}
                 >
-                  Software Engineer crafting seamless digital experiences with{" "}
+                  Software Engineer &amp; Full Stack Developer crafting scalable
+                  applications with{" "}
                   <span className="text-neutral-200 font-semibold">
                     Next.js
                   </span>
                   ,{" "}
                   <span className="text-neutral-200 font-semibold">NestJS</span>{" "}
-                  &amp; clean code.
+                  &amp; clean architecture.
                 </p>
-                <p className="text-neutral-700 text-sm leading-relaxed max-w-md">
-                  Passionate about web performance &amp; clean architecture.
-                  helping businesses grow online with scalable, maintainable
-                  solutions.
+                <p className="text-neutral-600 text-sm leading-relaxed max-w-md">
+                  CS student at Abdelhamid Mehri Constantine 2 University with 2+
+                  years of hands-on experience, 3 competitive hackathons, and
+                  production full-stack systems.
                 </p>
               </div>
 
@@ -581,7 +629,7 @@ export default function HomePage() {
                 <p className="font-mono text-[10px] tracking-[.14em] uppercase text-neutral-300 mb-1">
                   Software Engineer
                 </p>
-                <p className="font-bold text-lg">Noufel seif el islam</p>
+                <p className="font-bold text-lg">Nasri Noufel Seif El Islam</p>
               </div>
 
               <svg
@@ -840,35 +888,40 @@ export default function HomePage() {
                 </div>
                 <div className="flex flex-col gap-4">
                   {PROJECTS.map((p, i) => (
-                    <motion.div
+                    <Link
                       key={p.name}
-                      whileHover={{ x: 4 }}
-                      transition={{ duration: 0.18 }}
-                      className="group cursor-pointer"
+                      to={`/projectdetailspage/${p.id}`}
+                      className="block no-underline"
                     >
-                      <div className="flex justify-between items-start gap-3">
-                        <div className="flex-1 min-w-0">
-                          <div className="flex items-center gap-2 mb-1.5 flex-wrap">
-                            <span className="font-semibold text-black text-sm text-b transition-colors duration-200">
-                              {p.name}
-                            </span>
-                            <Badge>{p.tag}</Badge>
+                      <motion.div
+                        whileHover={{ x: 4 }}
+                        transition={{ duration: 0.18 }}
+                        className="group cursor-pointer"
+                      >
+                        <div className="flex justify-between items-start gap-3">
+                          <div className="flex-1 min-w-0">
+                            <div className="flex items-center gap-2 mb-1.5 flex-wrap">
+                              <span className="font-semibold text-black text-sm text-b transition-colors duration-200">
+                                {p.name}
+                              </span>
+                              <Badge>{p.tag}</Badge>
+                            </div>
+                            <p className="text-[12px] text-neutral-700 leading-relaxed">
+                              {p.desc}
+                            </p>
+                            <p className="font-mono text-[10px] text-neutral-800 mt-1.5">
+                              {p.date}
+                            </p>
                           </div>
-                          <p className="text-[12px] text-neutral-700 leading-relaxed">
-                            {p.desc}
-                          </p>
-                          <p className="font-mono text-[10px] text-neutral-800 mt-1.5">
-                            {p.date}
-                          </p>
+                          <span className="text-neutral-800 group-hover:text-[#7A93A8] transition-colors shrink-0 mt-0.5">
+                            <ArrowSvg size={13} />
+                          </span>
                         </div>
-                        <span className="text-neutral-800 group-hover:text-[#7A93A8] transition-colors shrink-0 mt-0.5">
-                          <ArrowSvg size={13} />
-                        </span>
-                      </div>
-                      {i < PROJECTS.length - 1 && (
-                        <div className="mt-4 h-px bg-[#b8b8b8]" />
-                      )}
-                    </motion.div>
+                        {i < PROJECTS.length - 1 && (
+                          <div className="mt-4 h-px bg-[#b8b8b8]" />
+                        )}
+                      </motion.div>
+                    </Link>
                   ))}
                 </div>
               </div>
@@ -914,11 +967,11 @@ export default function HomePage() {
                       <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
                     </svg>
                     <h3 className="font-semibold text-[13px] text-white">
-                      Leadership
+                      Leadership &amp; Mentoring
                     </h3>
                   </div>
                   <p className="text-[11px] text-neutral-600 leading-relaxed">
-                    Team coordination & mentoring
+                    Team coordination, club leadership &amp; peer mentoring
                   </p>
                 </div>
 
@@ -938,11 +991,11 @@ export default function HomePage() {
                       <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
                     </svg>
                     <h3 className="font-semibold text-[13px] text-white">
-                      Communication
+                      Public Speaking &amp; Teamwork
                     </h3>
                   </div>
                   <p className="text-[11px] text-neutral-600 leading-relaxed">
-                    Clear articulation & active listening
+                    Hackathon pitching, workshops &amp; clear communication
                   </p>
                 </div>
 
@@ -963,11 +1016,11 @@ export default function HomePage() {
                       <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
                     </svg>
                     <h3 className="font-semibold text-[13px] text-white">
-                      Project Management
+                      Adaptability &amp; Languages
                     </h3>
                   </div>
                   <p className="text-[11px] text-neutral-600 leading-relaxed">
-                    Agile methodologies & delivery
+                    Rapid self-learning · Arabic (Native), English (Conversational)
                   </p>
                 </div>
               </div>
@@ -1047,10 +1100,12 @@ export default function HomePage() {
               <h2 className="font-bold text-[15px] text-black mb-2.5">
                 About Me
               </h2>
-              <p className="text-sm text-neutral-700 font-bold leading-relaxed mb-5">
-                I enjoy building software solutions that solve real-world
-                problems. Always learning, always shipping. Exploring Testing
-                &amp; React Native.
+              <p className="text-sm text-neutral-800 font-bold leading-relaxed mb-5">
+                Computer Science student at Abdelhamid Mehri Constantine 2
+                University &amp; Full Stack Developer with 2+ years of hands-on
+                experience. Grounded in OOP, SOLID, and Design Patterns, while
+                actively studying UI/UX design alongside AI &amp; Machine
+                Learning.
               </p>
               <div className="flex flex-wrap gap-2">
                 {SKILLS.map((s) => (
@@ -1068,9 +1123,9 @@ export default function HomePage() {
               </p>
               <div className="flex flex-col flex-1 justify-between gap-0">
                 {[
-                  { v: "12+", l: "Projects Built" },
+                  { v: "18+", l: "Projects Built" },
                   { v: "2+", l: "Years Exp." },
-                  { v: "5+", l: "Clients Served" },
+                  { v: "3", l: "Hackathons & Clubs" },
                 ].map((s, i, a) => (
                   <div key={s.l}>
                     <p
@@ -1158,7 +1213,7 @@ export default function HomePage() {
               <h2 className="font-bold text-[15px] tracking-tight mb-5">
                 Experience
               </h2>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {EXPERIENCE.map((e) => (
                   <div
                     key={e.role}
@@ -1203,51 +1258,42 @@ export default function HomePage() {
                     </div>
 
                     <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-white mb-2">
-                      Association Rockay Chabab{" "}
-                      <span className="text-[#7A93A8] text-base font-normal font-mono block sm:inline">
-                        (جمعية رقي للشباب)
-                      </span>
+                      Leadership &amp; Community Involvement
                     </h2>
 
                     <p className="text-[13px] sm:text-[13.5px] text-neutral-400 leading-relaxed mb-5">
-                      Since 2024, I have been actively involved in <span className="text-neutral-200 font-semibold">Rockay Chabab</span>, a local youth and community association. I built their full-stack digital platform from scratch to streamline member registrations, organize events, and manage human resources.
+                      Active member and web developer across <span className="text-neutral-200 font-semibold">3 youth &amp; civic organizations</span>—building dedicated web platforms for each while developing leadership, public speaking, mentoring, and teamwork skills.
                     </p>
 
-                    {/* Growth Cards */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+                    {/* Growth & Clubs Cards */}
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
                       <div className="p-3.5 rounded-xl bg-[#161616] border border-[#222] hover:border-[#7A93A8]/30 transition-colors">
-                        <div className="flex items-center gap-2 mb-1.5">
-                          <div className="w-6 h-6 rounded-md bg-[#7A93A8]/15 flex items-center justify-center text-[#7A93A8]">
-                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                              <circle cx="9" cy="7" r="4"></circle>
-                              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                            </svg>
-                          </div>
-                          <h4 className="font-semibold text-[12.5px] text-white">Social Intelligence</h4>
+                        <div className="flex items-center justify-between gap-2 mb-1.5">
+                          <h4 className="font-semibold text-[12.5px] text-white">Association Rokay Chabab</h4>
+                          <span className="font-mono text-[9px] text-[#7A93A8]">Mila</span>
                         </div>
                         <p className="text-[11px] text-neutral-500 leading-relaxed">
-                          Developed deep empathy, active listening, and high-level interpersonal communication by working directly with youth and community leaders.
+                          Built and deployed the official platform (rockaychabab.site) to streamline member registration, events, and community initiatives.
                         </p>
                       </div>
 
                       <div className="p-3.5 rounded-xl bg-[#161616] border border-[#222] hover:border-[#7A93A8]/30 transition-colors">
-                        <div className="flex items-center gap-2 mb-1.5">
-                          <div className="w-6 h-6 rounded-md bg-[#7A93A8]/15 flex items-center justify-center text-[#7A93A8]">
-                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                              <circle cx="12" cy="12" r="10"></circle>
-                              <path d="m4.93 4.93 4.24 4.24"></path>
-                              <path d="m14.83 9.17 4.24-4.24"></path>
-                              <path d="m14.83 14.83 4.24 4.24"></path>
-                              <path d="m9.17 14.83-4.24 4.24"></path>
-                              <circle cx="12" cy="12" r="4"></circle>
-                            </svg>
-                          </div>
-                          <h4 className="font-semibold text-[12.5px] text-white">Teamwork &amp; Leadership</h4>
+                        <div className="flex items-center justify-between gap-2 mb-1.5">
+                          <h4 className="font-semibold text-[12.5px] text-white">Al-Bawsala Program</h4>
+                          <span className="font-mono text-[9px] text-[#7A93A8]">Compass</span>
                         </div>
                         <p className="text-[11px] text-neutral-500 leading-relaxed">
-                          Collaborated with multidisciplinary teams, organizing educational workshops, on-the-ground initiatives, and youth development events.
+                          Built i-bawsala.vercel.app for member registration and participated in legal, administrative, and civic simulation workshops.
+                        </p>
+                      </div>
+
+                      <div className="p-3.5 rounded-xl bg-[#161616] border border-[#222] hover:border-[#7A93A8]/30 transition-colors">
+                        <div className="flex items-center justify-between gap-2 mb-1.5">
+                          <h4 className="font-semibold text-[12.5px] text-white">Alrowad Youth Camp</h4>
+                          <span className="font-mono text-[9px] text-[#7A93A8]">Algeria</span>
+                        </div>
+                        <p className="text-[11px] text-neutral-500 leading-relaxed">
+                          Designed and built a dedicated website presenting camp programs, events, and youth leadership initiatives.
                         </p>
                       </div>
                     </div>

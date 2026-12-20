@@ -27,7 +27,7 @@ export default function SEO({
   const absoluteUrl = toAbsoluteUrl(url);
   const defaultKeywords =
     keywords ||
-    "Nasri Noufel,  Software Engineer, MERN Stack Developer, React Developer, Next.js Developer, Portfolio, Projects";
+    "Nasri Noufel Seif El Islam, Software Engineer, Full Stack Developer, Next.js, NestJS, React, TypeScript, PostgreSQL, Portfolio, Projects";
 
   return (
     <Helmet>

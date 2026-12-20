@@ -41,8 +41,15 @@ function Footer() {
                   Let's communicate and build your next project.
                 </h2>
                 <p className="mt-4 text-white max-w-md text-sm leading-relaxed">
-                  Available for freelance and full-time opportunities. I reply
-                  quickly on social media.
+                  Available for freelance and full-time opportunities. Reach out
+                  via email at{" "}
+                  <a
+                    href="mailto:noufelnasridevelopment@gmail.com"
+                    className="underline font-mono text-black hover:text-white transition-colors"
+                  >
+                    noufelnasridevelopment@gmail.com
+                  </a>{" "}
+                  or connect on social media.
                 </p>
               </div>
 
