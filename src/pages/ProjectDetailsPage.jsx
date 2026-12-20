@@ -2,8 +2,6 @@ import { PROJECTS } from "../Components/data";
 import Overview from "../Components/ProjectOverView";
 import TechStack from "../Components/ProjectTeckStack";
 import ProjectFeatures from "../Components/ProjectFeatures";
-import Architecture from "../Components/Architecture";
-import Challenges from "../Components/Challenges";
 import HeroProjectDetails from "../Components/HeroProjectDetails";
 import { useParams } from "react-router-dom";
 
@@ -41,9 +39,6 @@ export default function ProjectPage() {
       />
       <TechStack tech={project.tech} />
       <ProjectFeatures features={project.features} />
-      <Architecture architecture={project.architecture} />
-      <Challenges challenges={project.challenges}
-      lessons={project.learnings} />
     </main>
   );
 }

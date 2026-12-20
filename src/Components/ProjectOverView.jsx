@@ -5,72 +5,54 @@ import SectionTitle from "./SectionTitle";
 
 export default function Overview({
   overview,
+  role,
+  duration,
+  year,
+  status,
 }) {
+  const meta = [
+    { label: "Role", value: role },
+    { label: "Duration", value: duration },
+    { label: "Year", value: year },
+    { label: "Status", value: status },
+  ].filter((m) => m.value);
+
   return (
-    <section className="py-28">
-
+    <section className="py-16">
       <div className="max-w-[1450px] mx-auto px-6 lg:px-10">
+        <div className="max-w-4xl">
+          <SectionTitle
+            eyebrow="Overview"
+            title="Project Summary"
+          />
 
-        <div className="grid lg:grid-cols-[1fr_350px] gap-24">
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="text-base sm:text-lg text-neutral-400 leading-8"
+          >
+            {overview}
+          </motion.p>
 
-          {/* LEFT */}
-
-          <div>
-
-            <SectionTitle
-              eyebrow="Overview"
-              title="The Story Behind the Project"
-              description="Understanding the problem, the vision and the technical direction."
-            />
-
-            <motion.p
-              initial={{ opacity: 0, y: 25 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: .6 }}
-              className="text-lg text-neutral-400 leading-9"
-            >
-              {overview}
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ delay: .3 }}
-              className="grid md:grid-cols-3 gap-6 mt-16"
-            >
-              {[
-                {
-                  title: "Performance",
-                  value: "Optimized",
-                },
-                {
-                  title: "Architecture",
-                  value: "Scalable",
-                },
-                {
-                  title: "Responsive",
-                  value: "100%",
-                },
-              ].map((item) => (
+          {meta.length > 0 && (
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-10">
+              {meta.map((item) => (
                 <div
-                  key={item.title}
-                  className="rounded-2xl border border-[#202020] bg-[#111] p-6"
+                  key={item.label}
+                  className="rounded-2xl border border-[#202020] bg-[#111] p-4"
                 >
-                  <p className="font-mono uppercase text-[11px] tracking-[0.2em] text-neutral-500">
-                    {item.title}
+                  <p className="font-mono uppercase text-[10px] tracking-[0.2em] text-neutral-500">
+                    {item.label}
                   </p>
-
-                  <h3 className="mt-3 text-2xl font-bold">
+                  <p className="mt-1.5 text-sm font-semibold text-white">
                     {item.value}
-                  </h3>
+                  </p>
                 </div>
               ))}
-            </motion.div>
-          </div>
-
-       
+            </div>
+          )}
         </div>
       </div>
     </section>

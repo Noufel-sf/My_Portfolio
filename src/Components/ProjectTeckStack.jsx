@@ -15,46 +15,45 @@ export default function TechStack({tech}) {
       : [];
 
   return (
-    <section className="py-28 border-t border-[#181818]">
+    <section className="py-16 border-t border-[#181818]">
       <div className="max-w-[1450px] mx-auto px-6 lg:px-10">
 
         <SectionTitle
           eyebrow="Technology"
-          title="Built With Modern Technologies"
-          description="A carefully selected stack focused on performance, scalability and maintainability."
+          title="Tech Stack"
         />
 
-        <div className="grid md:grid-cols-2 gap-8 mt-16">
+        <div className="grid md:grid-cols-2 gap-6 mt-10">
 
           {sections.map((category, index) => (
             <motion.div
               key={category.title}
-              initial={{ opacity: 0, y: 40 }}
+              initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{
-                duration: .6,
-                delay: index * .1,
+                duration: .5,
+                delay: index * .08,
               }}
               viewport={{ once: true }}
-              className="rounded-3xl border border-[#202020] bg-[#111] p-8 hover:border-[#7A93A8]/30 transition-all"
+              className="rounded-2xl border border-[#202020] bg-[#111] p-6 hover:border-[#7A93A8]/30 transition-all"
             >
 
-              <h3 className="text-2xl font-bold mb-8">
+              <h3 className="text-lg font-bold mb-4">
                 {category.title}
               </h3>
 
-              <div className="flex flex-wrap gap-3">
+              <div className="flex flex-wrap gap-2.5">
 
                 {category.items.map((tech) => (
                   <motion.div
                     key={tech}
                     whileHover={{
-                      y: -4,
-                      scale: 1.03,
+                      y: -2,
+                      scale: 1.02,
                     }}
-                    className="flex items-center gap-3 rounded-xl border border-[#2a2a2a] bg-[#151515] px-4 py-3"
+                    className="flex items-center gap-2.5 rounded-xl border border-[#2a2a2a] bg-[#151515] px-3.5 py-2"
                   >
-                    <span className="w-2 h-2 rounded-full bg-[#7A93A8]" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#7A93A8]" />
 
                     <span className="font-mono text-[12px] tracking-wide text-neutral-300">
                       {tech}

@@ -103,7 +103,7 @@ function ProjectCard({ project, featured = false }) {
   const previewUrl = project.preview || project.live || project.github;
 
   return (
-    <Card className={featured ? "sm:col-span-2" : ""}>
+    <Card className={`${featured ? "sm:col-span-2 " : ""}h-full`}>
       <div
         className="group relative h-full flex flex-col cursor-pointer"
         onClick={() => navigate(`/projectdetailspage/${project.id}`)}
@@ -111,7 +111,7 @@ function ProjectCard({ project, featured = false }) {
         onMouseLeave={() => setIsHovered(false)}
       >
         {/* Project Image */}
-        <div className="relative h-48 bg-gradient-to-br from-[#1a1a1a] to-[#0f0f0f] overflow-hidden">
+        <div className="relative h-48 shrink-0 bg-gradient-to-br from-[#1a1a1a] to-[#0f0f0f] overflow-hidden">
           {projectImg ? (
             <img
               src={projectImg}
@@ -202,23 +202,30 @@ function ProjectCard({ project, featured = false }) {
             )}
           </div>
 
-          <h3 className="font-bold text-[15px] tracking-tight mb-2 group-hover:text-[#7A93A8] transition-colors duration-200">
+          <h3 className="font-bold text-[15px] leading-snug tracking-tight mb-2 line-clamp-2 group-hover:text-[#7A93A8] transition-colors duration-200">
             {project.name}
           </h3>
 
-          <p className="text-[13px] text-neutral-600 leading-relaxed mb-3">
+          <p className="text-[13px] text-neutral-600 leading-relaxed mb-4 line-clamp-3">
             {projectDesc}
           </p>
 
           {/* Tech Stack */}
-          <div className="flex flex-wrap gap-1.5 mb-3">
+          <div className="flex flex-wrap gap-1.5 mb-4 min-h-[54px] content-start">
             {techList.length > 0 ? (
-              techList.map((tech) => (
-                <span key={tech} className="inline-flex items-center gap-2 bg-[#7A93A8]/10 border border-[#7A93A8]/25 rounded-lg px-3 py-1 font-mono text-[10px] tracking-wider text-[#7A93A8]">
-                  <span className="w-1.5 h-1.5 rounded-sm bg-[#7A93A8] pulse inline-block" />
-                  {tech}
-                </span>
-              ))
+              <>
+                {techList.slice(0, 4).map((tech) => (
+                  <span key={tech} className="inline-flex items-center gap-1.5 bg-[#7A93A8]/10 border border-[#7A93A8]/25 rounded-lg px-2.5 py-1 font-mono text-[10px] tracking-wider text-[#7A93A8]">
+                    <span className="w-1.5 h-1.5 rounded-sm bg-[#7A93A8] inline-block" />
+                    {tech}
+                  </span>
+                ))}
+                {techList.length > 4 && (
+                  <span className="inline-flex items-center bg-[#1a1a1a] border border-[#2a2a2a] rounded-lg px-2.5 py-1 font-mono text-[10px] tracking-wider text-neutral-400">
+                    +{techList.length - 4}
+                  </span>
+                )}
+              </>
             ) : (
               <span className="font-mono text-[10px] text-neutral-600">
                 Tech stack unavailable
@@ -362,6 +369,7 @@ export default function Projects() {
                   initial="hidden"
                   animate="show"
                   exit="hidden"
+                  className="h-full"
                 >
                   <ProjectCard project={project} />
                 </motion.div>
