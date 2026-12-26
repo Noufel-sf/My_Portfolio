@@ -85,7 +85,7 @@ function Card({ children, className = "", id }) {
 // ── BADGE ────────────────────────────────────────────────────────────────────
 const Badge = ({ children, muted }) =>
   muted ? (
-    <span className="inline-flex items-center bg-[#1a1a1a] border border-[#2a2a2a] rounded-md px-2 py-0.5 font-mono text-[10px] tracking-wider text-neutral-600">
+    <span className="inline-flex items-center bg-[#1a1a1a] border border-[#2a2a2a] rounded-md px-2 py-0.5 font-mono text-[10px] tracking-wider text-neutral-400">
       {children}
     </span>
   ) : (
@@ -180,7 +180,7 @@ function BlogCard({ blog }) {
         <div className="p-5">
           <div className="flex items-center gap-2 mb-2 flex-wrap">
             <Badge>{blog.category}</Badge>
-            <span className="font-mono text-[10px] text-neutral-700">
+            <span className="font-mono text-[10px] text-neutral-400">
               {blog.date}
             </span>
           </div>
@@ -189,7 +189,7 @@ function BlogCard({ blog }) {
             {blog.name}
           </h3>
 
-          <p className="text-[13px] text-neutral-600 leading-relaxed mb-3">
+          <p className="text-[13px] text-neutral-300 leading-relaxed mb-3">
             {blog.desc}
           </p>
 
@@ -199,7 +199,7 @@ function BlogCard({ blog }) {
               href={blog.preview}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1 font-mono text-[11px] text-neutral-600 hover:text-[#7A93A8] transition-colors"
+              className="flex items-center gap-1 font-mono text-[11px] text-neutral-400 hover:text-[#7A93A8] transition-colors"
             >
               Live blog <ArrowSvg size={12} />
             </a>
@@ -261,7 +261,7 @@ export default function BlogsPage() {
             Featured <span className="text-[#7A93A8]">Blogs</span>
           </h1>
 
-          <p className="text-neutral-500 leading-relaxed max-w-2xl mb-8">
+          <p className="text-neutral-300 leading-relaxed max-w-2xl mb-8">
             A collection of my recent work showcasing full-stack development,
             modern UI/UX design, and clean code practices. Each blog post
             includes live previews and source code.
@@ -278,7 +278,7 @@ export default function BlogsPage() {
                 className={`px-4 cursor-pointer py-2 rounded-full font-mono text-[11px] tracking-wider transition-all duration-200 ${
                   filter === cat
                     ? "bg-[#7A93A8] text-white border border-[#7A93A8]"
-                    : "bg-[#111] text-neutral-600 border border-[#2a2a2a] hover:border-[#7A93A8]/50"
+                    : "bg-[#111] text-neutral-300 border border-[#2a2a2a] hover:border-[#7A93A8]/50"
                 }`}
               >
                 {cat}
@@ -315,7 +315,7 @@ export default function BlogsPage() {
           {/* Empty State */}
           {filteredBlogs.length === 0 && (
             <div className="text-center py-20">
-              <p className="text-neutral-600 font-mono text-sm">
+              <p className="text-neutral-400 font-mono text-sm">
                 No blogs found in this category
               </p>
             </div>
@@ -334,7 +334,7 @@ export default function BlogsPage() {
               <h2 className="font-extrabold text-2xl sm:text-3xl tracking-tight mb-3">
                 Let's Build Something Together
               </h2>
-              <p className="text-neutral-600 mb-6 max-w-lg mx-auto">
+              <p className="text-neutral-400 mb-6 max-w-lg mx-auto">
                 Have a project in mind? I'm always open to discussing new
                 opportunities and collaborations.
               </p>

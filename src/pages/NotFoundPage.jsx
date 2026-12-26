@@ -17,7 +17,7 @@ export default function NotFoundPage() {
       `}</style>
 
       <div className="text-center max-w-md">
-        <p className="font-mono text-[11px] tracking-[.2em] uppercase text-neutral-700 mb-6">
+        <p className="font-mono text-[11px] tracking-[.2em] uppercase text-neutral-400 mb-6">
           Error 404
         </p>
 
@@ -28,7 +28,7 @@ export default function NotFoundPage() {
           4<span className="text-[#7A93A8]">0</span>4
         </h1>
 
-        <p className="text-neutral-600 text-sm leading-relaxed mb-8">
+        <p className="text-neutral-400 text-sm leading-relaxed mb-8">
           Looks like this page got lost in the void.
           <br />
           Let's get you back on track.
@@ -44,7 +44,7 @@ export default function NotFoundPage() {
 
       <div className="absolute bottom-6 flex items-center gap-2">
         <div className="w-1.5 h-1.5 rounded-full bg-[#7A93A8] pulse" style={{animation:"pulse 2s ease-in-out infinite"}} />
-        <p className="font-mono text-[11px] text-neutral-800">Nasri noufel seif el islam</p>
+        <p className="font-mono text-[11px] text-neutral-400">Nasri Noufel Seif El Islam</p>
       </div>
     </div>
   );

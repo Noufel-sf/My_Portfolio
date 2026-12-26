@@ -13,7 +13,7 @@ export default function ProjectPage() {
     return (
       <main className="bg-[#080808] min-h-screen text-white flex items-center justify-center px-6">
         <div className="max-w-lg text-center space-y-4">
-          <p className="font-mono text-sm uppercase tracking-[0.25em] text-neutral-500">
+          <p className="font-mono text-sm uppercase tracking-[0.25em] text-neutral-400">
             Project not found
           </p>
           <h1 className="text-4xl font-black tracking-tight">

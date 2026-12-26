@@ -18,7 +18,7 @@ export default function Overview({
   ].filter((m) => m.value);
 
   return (
-    <section className="py-16">
+    <section className="py-16 scroll-reveal">
       <div className="max-w-[1450px] mx-auto px-6 lg:px-10">
         <div className="max-w-4xl">
           <SectionTitle
@@ -43,7 +43,7 @@ export default function Overview({
                   key={item.label}
                   className="rounded-2xl border border-[#202020] bg-[#111] p-4"
                 >
-                  <p className="font-mono uppercase text-[10px] tracking-[0.2em] text-neutral-500">
+                  <p className="font-mono uppercase text-[10px] tracking-[0.2em] text-neutral-400">
                     {item.label}
                   </p>
                   <p className="mt-1.5 text-sm font-semibold text-white">

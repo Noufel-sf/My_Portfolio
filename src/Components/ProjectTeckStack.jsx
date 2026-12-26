@@ -15,7 +15,7 @@ export default function TechStack({tech}) {
       : [];
 
   return (
-    <section className="py-16 border-t border-[#181818]">
+    <section className="py-16 border-t border-[#181818] scroll-reveal">
       <div className="max-w-[1450px] mx-auto px-6 lg:px-10">
 
         <SectionTitle

@@ -60,7 +60,7 @@ export default function HeroProjectDetails({ project }) {
         >
           <Link
             to="/projects"
-            className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.22em] text-neutral-500 hover:text-[#7A93A8] transition-colors"
+            className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.22em] text-neutral-400 hover:text-[#7A93A8] transition-colors"
           >
             <ArrowLeft size={14} />
             Back to Projects
@@ -74,11 +74,28 @@ export default function HeroProjectDetails({ project }) {
             variants={fadeUp}
             initial="hidden"
             animate="show"
+            className="flex items-center justify-center gap-2.5 flex-wrap"
           >
             <span className="inline-flex items-center gap-2 rounded-full border border-[#7A93A8]/20 bg-[#7A93A8]/10 px-4 py-2 font-mono text-[11px] uppercase tracking-[0.25em] text-[#7A93A8]">
               <Layers3 size={13} />
               {project.category}
             </span>
+            {project.tag && (
+              <span
+                className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 font-mono text-[11px] uppercase tracking-[0.25em] ${
+                  project.tag === "Hackathon"
+                    ? "border-purple-500/30 bg-purple-500/10 text-purple-300"
+                    : "border-emerald-500/30 bg-emerald-500/10 text-emerald-300"
+                }`}
+              >
+                <span
+                  className={`w-1.5 h-1.5 rounded-full ${
+                    project.tag === "Hackathon" ? "bg-purple-400" : "bg-emerald-400"
+                  }`}
+                />
+                {project.tag}
+              </span>
+            )}
           </motion.div>
 
           <motion.h1

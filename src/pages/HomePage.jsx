@@ -247,7 +247,7 @@ function Card({ children, className = "", id }) {
 // ── BADGE ────────────────────────────────────────────────────────────────────
 const Badge = ({ children, muted }) =>
   muted ? (
-    <span className="inline-flex items-center bg-[#1a1a1a] border border-[#2a2a2a] rounded-md px-2 py-0.5 font-mono text-[10px] tracking-wider text-neutral-600">
+    <span className="inline-flex items-center bg-[#1a1a1a] border border-[#2a2a2a] rounded-md px-2 py-0.5 font-mono text-[10px] tracking-wider text-neutral-400">
       {children}
     </span>
   ) : (
@@ -515,7 +515,7 @@ const EVOLVING_SKILLS_BOOKS = [
     gradient: "from-[#5A9474] via-[#4A7F62] to-[#335B44]",
     border: "border-[#7CB997]/40",
     badgeStyle: "bg-white/15 border-white/30 text-white",
-    desc: "AI & Python Fundamentals, Machine Learning, RAG & Gemini API",
+    desc: "AI & Python Fundamentals, Machine Learning, RAG ",
   },
 ];
 
@@ -575,19 +575,19 @@ export default function HomePage() {
                 </h1>
 
                 <p
-                  className="text-neutral-500 leading-relaxed mb-3 max-w-lg"
+                  className="text-neutral-300 leading-relaxed mb-3 max-w-lg"
                   style={{ fontSize: "clamp(.9rem,1.8vw,1.05rem)" }}
                 >
                   Software Engineer &amp; Full Stack Developer crafting scalable
                   applications with{" "}
-                  <span className="text-neutral-200 font-semibold">
+                  <span className="text-white font-semibold">
                     Next.js
                   </span>
                   ,{" "}
-                  <span className="text-neutral-200 font-semibold">NestJS</span>{" "}
+                  <span className="text-white font-semibold">NestJS</span>{" "}
                   &amp; clean architecture.
                 </p>
-                <p className="text-neutral-600 text-sm leading-relaxed max-w-md">
+                <p className="text-neutral-400 text-sm leading-relaxed max-w-md">
                   CS student at Abdelhamid Mehri Constantine 2 University with 2+
                   years of hands-on experience, 3 competitive hackathons, and
                   production full-stack systems.
@@ -597,7 +597,7 @@ export default function HomePage() {
               <div className="relative z-10 flex items-center gap-2.5 flex-wrap mt-8 pt-6 border-t border-[#1a1a1a]">
                 {SOCIALS.map((s) => (
                   <Magnetic key={s.label} href={s.href}>
-                    <span className="w-10 h-10 rounded-full border border-[#2a2a2a] flex items-center justify-center text-neutral-600 hover:border-[#7A93A8] hover:text-[#7A93A8] hover:bg-[#7A93A8]/10 transition-all duration-200 cursor-pointer">
+                    <span className="w-10 h-10 rounded-full border border-[#2a2a2a] flex items-center justify-center text-neutral-400 hover:border-[#7A93A8] hover:text-[#7A93A8] hover:bg-[#7A93A8]/10 transition-all duration-200 cursor-pointer">
                       <Icon d={s.icon} size={16} />
                     </span>
                   </Magnetic>
@@ -606,7 +606,7 @@ export default function HomePage() {
                 <a
                   href="/cv.pdf"
                   download="Noufelseifelislam_CV.pdf"
-                  className="flex items-center gap-1.5 font-mono text-[11px] text-neutral-700 hover:text-white transition-colors duration-200"
+                  className="flex items-center gap-1.5 font-mono text-[11px] text-neutral-400 hover:text-white transition-colors duration-200"
                 >
                   Download CV <ArrowSvg />
                 </a>
@@ -644,7 +644,7 @@ export default function HomePage() {
 
           {/* MY TECH STACKS ─ col-span-6 */}
           <motion.div variants={up} className="sm:col-span-2 lg:col-span-6">
-            <Card className="p-6 sm:p-7 flex flex-col justify-between h-full group hover:border-[#7A93A8]/40 transition-all duration-300">
+            <Card className="scroll-reveal p-6 sm:p-7 flex flex-col justify-between h-full group hover:border-[#7A93A8]/40 transition-all duration-300">
               <div>
                 <div className="flex items-center gap-2 mb-1.5">
                   <svg
@@ -664,7 +664,7 @@ export default function HomePage() {
                     My tech stacks
                   </h2>
                 </div>
-                <p className="text-[12px] text-neutral-500 mb-5">
+                <p className="text-[12px] text-neutral-400 mb-5">
                   If you like using these tools too, we'll get along.
                 </p>
 
@@ -685,7 +685,7 @@ export default function HomePage() {
                             <span className="font-semibold text-[12px] text-neutral-200 group-hover/item:text-white transition-colors whitespace-nowrap">
                               {item.name}
                             </span>
-                            <span className="font-mono text-[8.5px] text-neutral-500 uppercase tracking-wider">
+                            <span className="font-mono text-[8.5px] text-neutral-400 uppercase tracking-wider">
                               {item.category}
                             </span>
                           </div>
@@ -709,7 +709,7 @@ export default function HomePage() {
                             <span className="font-semibold text-[12px] text-neutral-200 group-hover/item:text-white transition-colors whitespace-nowrap">
                               {item.name}
                             </span>
-                            <span className="font-mono text-[8.5px] text-neutral-500 uppercase tracking-wider">
+                            <span className="font-mono text-[8.5px] text-neutral-400 uppercase tracking-wider">
                               {item.category}
                             </span>
                           </div>
@@ -721,7 +721,7 @@ export default function HomePage() {
               </div>
 
               <div className="mt-5 pt-3.5 border-t border-[#1a1a1a] flex items-center justify-between">
-                <span className="font-mono text-[10px] text-neutral-600 tracking-wider">
+                <span className="font-mono text-[10px] text-neutral-400 tracking-wider">
                   MODERN ECOSYSTEM ({TECH_STACK_ROW_1.length + TECH_STACK_ROW_2.length}+ TOOLS)
                 </span>
                 <span className="font-mono text-[10px] text-[#7A93A8] flex items-center gap-1.5">
@@ -734,7 +734,7 @@ export default function HomePage() {
 
           {/* CONSISTENT BUILDER ─ col-span-6 */}
           <motion.div variants={up} className="sm:col-span-2 lg:col-span-6">
-            <Card className="p-6 sm:p-7 flex flex-col justify-between h-full group hover:border-[#7A93A8]/40 transition-all duration-300">
+            <Card className="scroll-reveal p-6 sm:p-7 flex flex-col justify-between h-full group hover:border-[#7A93A8]/40 transition-all duration-300">
               <div>
                 <div className="flex items-center gap-2 mb-1.5">
                   <Icon d={GITHUB} size={20} />
@@ -742,7 +742,7 @@ export default function HomePage() {
                     Consistent Builder
                   </h2>
                 </div>
-                <p className="text-[12px] text-neutral-500 mb-6">
+                <p className="text-[12px] text-neutral-400 mb-6">
                   I push code almost every day. Visit my GitHub:{" "}
                   <a
                     href="https://github.com/Noufel-sf"
@@ -773,7 +773,7 @@ export default function HomePage() {
                   </div>
 
                   {/* Legend */}
-                  <div className="flex items-center justify-between mt-4 pt-3 border-t border-[#181818] text-[10px] font-mono text-neutral-600">
+                  <div className="flex items-center justify-between mt-4 pt-3 border-t border-[#181818] text-[10px] font-mono text-neutral-400">
                     <div className="flex items-center gap-1.5">
                       <span>Less</span>
                       <span className="w-2.5 h-2.5 rounded-[2px] bg-[#151515] border border-[#222]" />
@@ -789,7 +789,7 @@ export default function HomePage() {
               </div>
 
               <div className="mt-6 pt-4 border-t border-[#1a1a1a] flex items-center justify-between">
-                <span className="font-mono text-[10px] text-neutral-600 tracking-wider">
+                <span className="font-mono text-[10px] text-neutral-400 tracking-wider">
                   OPEN SOURCE &amp; COMMITS
                 </span>
                 <a
@@ -806,7 +806,7 @@ export default function HomePage() {
 
           {/* I KEEP EVOLVING MY SKILLS ─ col-span-6 */}
           <motion.div variants={up} className="sm:col-span-2 lg:col-span-6">
-            <Card className="p-6 sm:p-7 flex flex-col justify-between h-full group hover:border-[#7A93A8]/40 transition-all duration-300">
+            <Card className="scroll-reveal p-6 sm:p-7 flex flex-col justify-between h-full group hover:border-[#7A93A8]/40 transition-all duration-300">
               <div>
                 <div className="flex items-center gap-2 mb-1.5">
                   <div className="w-6 h-6 rounded-lg bg-[#7A93A8]/20 flex items-center justify-center text-[#7A93A8]">
@@ -828,7 +828,7 @@ export default function HomePage() {
                     I Keep evolving my skills
                   </h2>
                 </div>
-                <p className="text-[12px] text-neutral-500 mb-5 leading-relaxed">
+                <p className="text-[12px] text-neutral-400 mb-5 leading-relaxed">
                   From enhancing my problem solving skills to keeping myself updated with new tech
                 </p>
 
@@ -861,7 +861,7 @@ export default function HomePage() {
               </div>
 
               <div className="mt-6 pt-4 border-t border-[#1a1a1a] flex items-center justify-between">
-                <span className="font-mono text-[10px] text-neutral-600 tracking-wider">
+                <span className="font-mono text-[10px] text-neutral-400 tracking-wider">
                   CONTINUOUS GROWTH
                 </span>
                 <span className="font-mono text-[10px] text-[#7A93A8]">
@@ -873,7 +873,7 @@ export default function HomePage() {
 
           {/* PROJECTS ─ col-span-6 */}
           <motion.div variants={up} className="sm:col-span-2 lg:col-span-6">
-            <div className="p-6 rounded-2xl bg-[#d1d1d1] h-full flex flex-col justify-between" id="projects">
+            <div className="scroll-reveal p-6 rounded-2xl bg-[#d1d1d1] h-full flex flex-col justify-between" id="projects">
               <div>
                 <div className="flex items-center justify-between mb-5">
                   <h2 className="font-bold text-black text-[15px] tracking-tight">
@@ -941,10 +941,10 @@ export default function HomePage() {
 
           {/* SOFT SKILLS ─ col-span-3 */}
           <motion.div variants={up} className="lg:col-span-3">
-            <Card className="p-6 h-full">
+            <Card className="scroll-reveal p-6 h-full">
               <div className="flex items-center gap-2 mb-5">
                 <div className="w-2 h-2 rounded-full bg-[#7A93A8] pulse" />
-                <span className="font-mono text-[10px] tracking-[.16em] uppercase text-neutral-700">
+                <span className="font-mono text-[10px] tracking-[.16em] uppercase text-neutral-400">
                   Soft Skills
                 </span>
               </div>
@@ -970,7 +970,7 @@ export default function HomePage() {
                       Leadership &amp; Mentoring
                     </h3>
                   </div>
-                  <p className="text-[11px] text-neutral-600 leading-relaxed">
+                  <p className="text-[11px] text-neutral-400 leading-relaxed">
                     Team coordination, club leadership &amp; peer mentoring
                   </p>
                 </div>
@@ -994,7 +994,7 @@ export default function HomePage() {
                       Public Speaking &amp; Teamwork
                     </h3>
                   </div>
-                  <p className="text-[11px] text-neutral-600 leading-relaxed">
+                  <p className="text-[11px] text-neutral-400 leading-relaxed">
                     Hackathon pitching, workshops &amp; clear communication
                   </p>
                 </div>
@@ -1019,7 +1019,7 @@ export default function HomePage() {
                       Adaptability &amp; Languages
                     </h3>
                   </div>
-                  <p className="text-[11px] text-neutral-600 leading-relaxed">
+                  <p className="text-[11px] text-neutral-400 leading-relaxed">
                     Rapid self-learning · Arabic (Native), English (Conversational)
                   </p>
                 </div>
@@ -1029,14 +1029,14 @@ export default function HomePage() {
 
           {/* ENTJ MINDSET ─ col-span-3 */}
           <motion.div variants={up} className="lg:col-span-3">
-            <Card className="p-6 h-full bg-gradient-to-br from-[#7A93A8]/10 to-[#111]">
+            <Card className="scroll-reveal p-6 h-full bg-gradient-to-br from-[#7A93A8]/10 to-[#111]">
               <div className="flex items-center gap-2 mb-4">
                 <div className="w-8 h-8 rounded-lg bg-[#7A93A8]/20 flex items-center justify-center">
                   <span className="font-black text-[14px] text-[#7A93A8]">
                     E
                   </span>
                 </div>
-                <span className="font-mono text-[10px] tracking-[.16em] uppercase text-neutral-700">
+                <span className="font-mono text-[10px] tracking-[.16em] uppercase text-neutral-400">
                   Personality
                 </span>
               </div>
@@ -1045,33 +1045,33 @@ export default function HomePage() {
                 ENTJ Mindset
               </h3>
 
-              <p className="text-[11px] text-neutral-500 leading-relaxed mb-4">
+              <p className="text-[11px] text-neutral-300 leading-relaxed mb-4">
                 Strategic Commander • Natural Leader
               </p>
 
               <div className="space-y-2.5">
                 <div className="flex items-start gap-2">
                   <div className="w-1 h-1 rounded-full bg-[#7A93A8] mt-1.5 shrink-0" />
-                  <p className="text-[11px] text-neutral-600 leading-relaxed">
+                  <p className="text-[11px] text-neutral-400 leading-relaxed">
                     Strategic thinking & long-term vision
                   </p>
                 </div>
                 <div className="flex items-start gap-2">
                   <div className="w-1 h-1 rounded-full bg-[#7A93A8] mt-1.5 shrink-0" />
-                  <p className="text-[11px] text-neutral-600 leading-relaxed">
+                  <p className="text-[11px] text-neutral-400 leading-relaxed">
                     Decisive problem-solving approach
                   </p>
                 </div>
                 <div className="flex items-start gap-2">
                   <div className="w-1 h-1 rounded-full bg-[#7A93A8] mt-1.5 shrink-0" />
-                  <p className="text-[11px] text-neutral-600 leading-relaxed">
+                  <p className="text-[11px] text-neutral-400 leading-relaxed">
                     Goal-oriented & results-driven
                   </p>
                 </div>
               </div>
 
               <div className="mt-4 pt-4 border-t border-[#1a1a1a]">
-                <p className="font-mono text-[9px] tracking-wider uppercase text-neutral-700">
+                <p className="font-mono text-[9px] tracking-wider uppercase text-neutral-400">
                   "Efficiency through strategy"
                 </p>
               </div>
@@ -1080,7 +1080,7 @@ export default function HomePage() {
 
           {/* QUOTE ─ col-span-6 */}
           <motion.div variants={up} className="sm:col-span-2 lg:col-span-6">
-            <Card className="p-7 flex flex-col justify-center bg-gradient-to-br from-[#111] to-[#161616] h-full">
+            <Card className="scroll-reveal p-7 flex flex-col justify-center bg-gradient-to-br from-[#111] to-[#161616] h-full">
               <svg width="48" height="48" viewBox="0 0 24 24" fill="#7A93A8">
                 <path d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
               </svg>
@@ -1088,7 +1088,7 @@ export default function HomePage() {
                 "There is nothing imposible to him who will try"
               </blockquote>
               <div className="mt-4 w-8 h-0.5 bg-[#7A93A8] rounded-full" />
-              <p className="mt-4 text-sm text-neutral-500 font-mono tracking-wider uppercase">
+              <p className="mt-4 text-sm text-neutral-400 font-mono tracking-wider uppercase">
                 Alexander the great
               </p>
             </Card>
@@ -1096,7 +1096,7 @@ export default function HomePage() {
 
           {/* ABOUT + SKILLS ─ col-span-5 */}
           <motion.div variants={up} className="sm:col-span-2 lg:col-span-5">
-            <div className="p-6 h-full bg-[#7A93A8] rounded-2xl  ">
+            <div className="scroll-reveal p-6 h-full bg-[#7A93A8] rounded-2xl  ">
               <h2 className="font-bold text-[15px] text-black mb-2.5">
                 About Me
               </h2>
@@ -1117,7 +1117,7 @@ export default function HomePage() {
 
           {/* STATS ─ col-span-3 */}
           <motion.div variants={up} className="lg:col-span-3">
-            <div className="p-6 bg-[#d1d1e1] rounded-2xl flex flex-col h-full">
+            <div className="scroll-reveal p-6 bg-[#d1d1e1] rounded-2xl flex flex-col h-full">
               <p className="font-mono text-[12px] tracking-[.16em] uppercase text-black mb-5">
                 Stats
               </p>
@@ -1151,7 +1151,7 @@ export default function HomePage() {
 
           {/* EDUCATION & ACHIEVEMENTS ─ col-span-4 */}
           <motion.div variants={up} className="sm:col-span-2 lg:col-span-4">
-            <Card className="p-6 h-full flex flex-col justify-between">
+            <Card className="scroll-reveal p-6 h-full flex flex-col justify-between">
               <div>
                 <h2 className="font-bold text-[15px] tracking-tight mb-4">
                   Education &amp; Certs
@@ -1166,7 +1166,7 @@ export default function HomePage() {
                       />
                       <div>
                         <p className="font-semibold text-[13px]">{e.name}</p>
-                        <p className="font-mono text-[10px] text-neutral-500 mt-0.5">
+                        <p className="font-mono text-[10px] text-neutral-400 mt-0.5">
                           {e.school} · {e.year}
                         </p>
                       </div>
@@ -1197,7 +1197,7 @@ export default function HomePage() {
                           {a.year}
                         </span>
                       </div>
-                      <p className="text-[11px] text-neutral-500 leading-relaxed">
+                      <p className="text-[11px] text-neutral-400 leading-relaxed">
                         {a.desc}
                       </p>
                     </div>
@@ -1209,7 +1209,7 @@ export default function HomePage() {
 
           {/* EXPERIENCE ─ col-span-12 */}
           <motion.div variants={up} className="sm:col-span-2 lg:col-span-12">
-            <Card className="p-6 h-full" id="experience">
+            <Card className="scroll-reveal p-6 h-full" id="experience">
               <h2 className="font-bold text-[15px] tracking-tight mb-5">
                 Experience
               </h2>
@@ -1224,10 +1224,10 @@ export default function HomePage() {
                       {e.current && <Badge>Current</Badge>}
                     </div>
                     <p className="font-mono text-[11px] mb-1">{e.company}</p>
-                    <p className="font-mono text-[10px] text-neutral-700 mb-2.5">
+                    <p className="font-mono text-[10px] text-neutral-400 mb-2.5">
                       {e.period}
                     </p>
-                    <p className="text-[12px] text-neutral-600 leading-relaxed">
+                    <p className="text-[12px] text-neutral-300 leading-relaxed">
                       {e.desc}
                     </p>
                   </div>
@@ -1238,7 +1238,7 @@ export default function HomePage() {
 
           {/* COMMUNITY & ASSOCIATION ─ col-span-12 */}
           <motion.div variants={up} className="col-span-1 sm:col-span-2 lg:col-span-12">
-            <Card className="p-6 sm:p-8 relative overflow-hidden group hover:border-[#7A93A8]/40 transition-all duration-300" id="community">
+            <Card className="scroll-reveal p-6 sm:p-8 relative overflow-hidden group hover:border-[#7A93A8]/40 transition-all duration-300" id="community">
               {/* Ambient Glow */}
               <div className="absolute top-0 right-0 w-96 h-96 bg-[#7A93A8]/5 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
 
@@ -1252,7 +1252,7 @@ export default function HomePage() {
                         <span className="w-1.5 h-1.5 rounded-full bg-[#7A93A8] animate-pulse" />
                         Community &amp; Civic Engagement
                       </span>
-                      <span className="font-mono text-[10.5px] text-neutral-500">
+                      <span className="font-mono text-[10.5px] text-neutral-400">
                         2024 – Present · Mila
                       </span>
                     </div>
@@ -1261,8 +1261,8 @@ export default function HomePage() {
                       Leadership &amp; Community Involvement
                     </h2>
 
-                    <p className="text-[13px] sm:text-[13.5px] text-neutral-400 leading-relaxed mb-5">
-                      Active member and web developer across <span className="text-neutral-200 font-semibold">3 youth &amp; civic organizations</span>—building dedicated web platforms for each while developing leadership, public speaking, mentoring, and teamwork skills.
+                    <p className="text-[13px] sm:text-[13.5px] text-neutral-300 leading-relaxed mb-5">
+                      Active member and web developer across <span className="text-white font-semibold">3 youth &amp; civic organizations</span>—building dedicated web platforms for each while developing leadership, public speaking, mentoring, and teamwork skills.
                     </p>
 
                     {/* Growth & Clubs Cards */}
@@ -1272,7 +1272,7 @@ export default function HomePage() {
                           <h4 className="font-semibold text-[12.5px] text-white">Association Rokay Chabab</h4>
                           <span className="font-mono text-[9px] text-[#7A93A8]">Mila</span>
                         </div>
-                        <p className="text-[11px] text-neutral-500 leading-relaxed">
+                        <p className="text-[11px] text-neutral-400 leading-relaxed">
                           Built and deployed the official platform (rockaychabab.site) to streamline member registration, events, and community initiatives.
                         </p>
                       </div>
@@ -1282,7 +1282,7 @@ export default function HomePage() {
                           <h4 className="font-semibold text-[12.5px] text-white">Al-Bawsala Program</h4>
                           <span className="font-mono text-[9px] text-[#7A93A8]">Compass</span>
                         </div>
-                        <p className="text-[11px] text-neutral-500 leading-relaxed">
+                        <p className="text-[11px] text-neutral-400 leading-relaxed">
                           Built i-bawsala.vercel.app for member registration and participated in legal, administrative, and civic simulation workshops.
                         </p>
                       </div>
@@ -1292,7 +1292,7 @@ export default function HomePage() {
                           <h4 className="font-semibold text-[12.5px] text-white">Alrowad Youth Camp</h4>
                           <span className="font-mono text-[9px] text-[#7A93A8]">Algeria</span>
                         </div>
-                        <p className="text-[11px] text-neutral-500 leading-relaxed">
+                        <p className="text-[11px] text-neutral-400 leading-relaxed">
                           Designed and built a dedicated website presenting camp programs, events, and youth leadership initiatives.
                         </p>
                       </div>
@@ -1338,7 +1338,7 @@ export default function HomePage() {
                         <p className="font-semibold text-xs text-neutral-200">
                           Digital Platform &amp; Community Impact
                         </p>
-                        <p className="font-mono text-[10px] text-neutral-500 mt-0.5">
+                        <p className="font-mono text-[10px] text-neutral-400 mt-0.5">
                           Built with React &amp; Node.js · 200+ Active Members
                         </p>
                       </div>
@@ -1357,7 +1357,7 @@ export default function HomePage() {
             variants={up}
             className="col-span-1 sm:col-span-2 lg:col-span-12"
           >
-            <div className="relative bg-[#7A93A8] rounded-2xl p-8 sm:p-12 overflow-hidden min-h-[350px]">
+            <div className="scroll-reveal relative bg-[#7A93A8] rounded-2xl p-8 sm:p-12 overflow-hidden min-h-[350px]">
               {/* Header */}
               <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
                 <span className="font-mono text-[10px] tracking-[.16em] uppercase text-black">
@@ -1457,7 +1457,7 @@ export default function HomePage() {
             className="col-span-1 sm:col-span-2 lg:col-span-12"
           >
             <Card
-              className="p-8 sm:p-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 bg-gradient-to-br from-[#131313] to-[#0f0f0f] border-[#202020]"
+              className="scroll-reveal p-8 sm:p-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 bg-gradient-to-br from-[#131313] to-[#0f0f0f] border-[#202020]"
               id="contact"
             >
               <div>
@@ -1473,7 +1473,7 @@ export default function HomePage() {
                 >
                   Got a project in mind?
                 </h2>
-                <p className="text-sm text-neutral-600 mt-2">
+                <p className="text-sm text-neutral-400 mt-2">
                   Currently available for freelance &amp; full-time roles.
                 </p>
               </div>

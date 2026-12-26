@@ -24,6 +24,7 @@ export const PROJECTS = [
     ],
 
     category: "full Stack",
+    tag: "Freelance",
 
     date: "February 2026",
 
@@ -295,6 +296,7 @@ export const PROJECTS = [
     ],
   
     category: "full Stack",
+    tag: "Freelance",
 
     date: "2026",
 
@@ -653,17 +655,17 @@ export const PROJECTS = [
   {
     id: 6,
 
-    slug: "dz-young-leaders",
+  slug: "lugal-rowad-youth-cers",
 
-    name: "DZ Young Leaders project",
+    name: "AL Rowad youth camp",
 
     subtitle:
-      "A modern landing website introducing the DZ Young Leaders initiative and its mission.",
+      "A modern landing website ing introducAl Rowad yo mission.",
 
-    desc: "A responsive website presenting the DZ Young Leaders project with engaging animations.",
+    desc: "A responsive webnting the site preseAl Rowad uth camprs project with engaging animations.",
 
     overview:
-      "This project was developed to present the DZ Young Leaders initiative through a clean and modern user experience. The website highlights the organization's mission, objectives, team and activities while providing visitors with an engaging browsing experience powered by GSAP animations and responsive layouts.",
+      "This project was developed to presentAl Rowad ative through a clean and modern user experience. The website highlights the organization's mission, objectives, team and activities while providing visitors with an engaging browsing experience powered by GSAP animations and responsive layouts.",
 
     image: "/khadijahome.png",
     images: [
@@ -675,6 +677,7 @@ export const PROJECTS = [
     ],
 
     category: "Frontend",
+    tag: "Freelance",
 
     date: "2026",
 
@@ -776,9 +779,9 @@ export const PROJECTS = [
   {
     id: 7,
 
-    slug: "dz-young-leaders",
+    slug: "AL Bawsala",
 
-    name: "DZ Young Leaders project",
+    name: "AL Bawsala",
 
     subtitle:
       "A modern landing website introducing the DZ Young Leaders initiative and its mission.",
@@ -797,6 +800,7 @@ export const PROJECTS = [
       "/ilyas5.PNG"
     ],
     category: "Frontend",
+    tag: "Freelance",
 
     date: "2026",
 
@@ -916,6 +920,7 @@ export const PROJECTS = [
     ],
 
     category: "Frontend",
+    tag: "Freelance",
 
     date: "2026",
 
@@ -1018,7 +1023,7 @@ export const PROJECTS = [
 
     slug: "designer-portfolio",
 
-    name: "Developer Portfolio",
+    name: "Personal Portfolio",
 
     subtitle:
       "A modern portfolio built to showcase projects, skills and professional experience.",
@@ -1038,6 +1043,7 @@ export const PROJECTS = [
     ],
 
     category: "Frontend",
+    tag: "Freelance",
 
     date: "2026",
 
@@ -1614,6 +1620,7 @@ export const PROJECTS = [
       "/darchabab5.png"
     ],
     category: "Frontend",
+    tag: "Freelance",
     date: "2026",
     duration: "1 Month",
     role: "Frontend Developer & UI/UX Designer",
@@ -2089,6 +2096,7 @@ export const PROJECTS = [
       "/hack5.png",
     ],
     category: "full Stack",
+    tag: "Hackathon",
     date: "November 2026",
     duration: "1 Month",
     role: "Full Stack Developer & System Architect",

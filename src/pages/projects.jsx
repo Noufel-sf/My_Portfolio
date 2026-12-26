@@ -84,7 +84,7 @@ function Card({ children, className = "", id }) {
 // ── BADGE ────────────────────────────────────────────────────────────────────
 const Badge = ({ children, muted }) =>
   muted ? (
-    <span className="inline-flex items-center bg-[#1a1a1a] border border-[#2a2a2a] rounded-md px-2 py-0.5 font-mono text-[10px] tracking-wider text-neutral-600">
+    <span className="inline-flex items-center bg-[#1a1a1a] border border-[#2a2a2a] rounded-md px-2 py-0.5 font-mono text-[10px] tracking-wider text-neutral-400">
       {children}
     </span>
   ) : (
@@ -103,7 +103,7 @@ function ProjectCard({ project, featured = false }) {
   const previewUrl = project.preview || project.live || project.github;
 
   return (
-    <Card className={`${featured ? "sm:col-span-2 " : ""}h-full`}>
+    <Card className={`${featured ? "sm:col-span-2 " : ""}h-full scroll-reveal`}>
       <div
         className="group relative h-full flex flex-col cursor-pointer"
         onClick={() => navigate(`/projectdetailspage/${project.id}`)}
@@ -189,6 +189,22 @@ function ProjectCard({ project, featured = false }) {
         <div className="p-5 flex-1 flex flex-col">
           <div className="flex items-center gap-2 mb-2 flex-wrap">
             <Badge>{project.category}</Badge>
+            {project.tag && (
+              <span
+                className={`inline-flex items-center gap-1.5 rounded-md px-2 py-0.5 font-mono text-[10px] tracking-wider border ${
+                  project.tag === "Hackathon"
+                    ? "bg-purple-500/10 border-purple-500/30 text-purple-300"
+                    : "bg-emerald-500/10 border-emerald-500/30 text-emerald-300"
+                }`}
+              >
+                <span
+                  className={`w-1.5 h-1.5 rounded-full ${
+                    project.tag === "Hackathon" ? "bg-purple-400" : "bg-emerald-400"
+                  }`}
+                />
+                {project.tag}
+              </span>
+            )}
             {project.notice && (
               <span className="inline-flex items-center gap-1.5 bg-amber-500/10 border border-amber-500/25 rounded-md px-2 py-0.5 font-mono text-[10px] tracking-wider text-amber-400">
                 <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
@@ -196,7 +212,7 @@ function ProjectCard({ project, featured = false }) {
               </span>
             )}
             {project.date && (
-              <span className="font-mono text-[10px] text-neutral-700">
+              <span className="font-mono text-[10px] text-neutral-400">
                 {project.date}
               </span>
             )}
@@ -206,7 +222,7 @@ function ProjectCard({ project, featured = false }) {
             {project.name}
           </h3>
 
-          <p className="text-[13px] text-neutral-600 leading-relaxed mb-4 line-clamp-3">
+          <p className="text-[13px] text-neutral-300 leading-relaxed mb-4 line-clamp-3">
             {projectDesc}
           </p>
 
@@ -227,7 +243,7 @@ function ProjectCard({ project, featured = false }) {
                 )}
               </>
             ) : (
-              <span className="font-mono text-[10px] text-neutral-600">
+              <span className="font-mono text-[10px] text-neutral-400">
                 Tech stack unavailable
               </span>
             )}
@@ -241,12 +257,12 @@ function ProjectCard({ project, featured = false }) {
                   href={previewUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-1 font-mono text-[11px] text-neutral-600 hover:text-[#7A93A8] transition-colors"
+                  className="flex items-center gap-1 font-mono text-[11px] text-neutral-400 hover:text-[#7A93A8] transition-colors"
                   onClick={(e) => e.stopPropagation()}
                 >
                   Live Site <ArrowSvg size={12} />
                 </a>
-                {project.github && <span className="text-neutral-800">•</span>}
+                {project.github && <span className="text-neutral-600">•</span>}
               </>
             )}
             {project.github && (
@@ -254,7 +270,7 @@ function ProjectCard({ project, featured = false }) {
                 href={project.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-1 font-mono text-[11px] text-neutral-600 hover:text-[#7A93A8] transition-colors"
+                className="flex items-center gap-1 font-mono text-[11px] text-neutral-400 hover:text-[#7A93A8] transition-colors"
                 onClick={(e) => e.stopPropagation()}
               >
                 Code <ArrowSvg size={12} />
@@ -275,14 +291,31 @@ function ProjectCard({ project, featured = false }) {
 }
 
 // ── MAIN ─────────────────────────────────────────────────────────────────────
+const PROJECT_ORDER = [
+  18, 17, 16, 15, 14, 13, // Latest projects at top
+  1, 2, 9, 4, 5,          // First projects in the middle
+  10, 11, 12, 6, 7, 8, 3, // Remaining projects
+];
+
+const orderedProjects = [...PROJECTS].sort((a, b) => {
+  const indexA = PROJECT_ORDER.indexOf(a.id);
+  const indexB = PROJECT_ORDER.indexOf(b.id);
+  if (indexA === -1 && indexB === -1) return b.id - a.id;
+  if (indexA === -1) return -1;
+  if (indexB === -1) return 1;
+  return indexA - indexB;
+});
+
 export default function Projects() {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-50px" });
   const [filter, setFilter] = useState("All");
 
-  const categories = ["All", ...new Set(PROJECTS.map((p) => p.category))];
+  const categories = ["All", ...new Set(orderedProjects.map((p) => p.category))];
   const filteredProjects =
-    filter === "All" ? PROJECTS : PROJECTS.filter((p) => p.category === filter);
+    filter === "All"
+      ? orderedProjects
+      : orderedProjects.filter((p) => p.category === filter);
 
   return (
     <>
@@ -325,7 +358,7 @@ export default function Projects() {
             Featured <span className="text-[#7A93A8]">Projects</span>
           </h1>
 
-          <p className="text-neutral-500 leading-relaxed max-w-2xl mb-8">
+          <p className="text-neutral-300 leading-relaxed max-w-2xl mb-8">
             A collection of my recent work showcasing full-stack development,
             modern UI/UX design, and clean code practices. Each project includes
             live previews and source code.
@@ -342,7 +375,7 @@ export default function Projects() {
                 className={`px-4 cursor-pointer py-2 rounded-full font-mono text-[11px] tracking-wider transition-all duration-200 ${
                   filter === cat
                     ? "bg-[#7A93A8] text-white border border-[#7A93A8]"
-                    : "bg-[#111] text-neutral-600 border border-[#2a2a2a] hover:border-[#7A93A8]/50"
+                    : "bg-[#111] text-neutral-300 border border-[#2a2a2a] hover:border-[#7A93A8]/50"
                 }`}
               >
                 {cat}
@@ -380,7 +413,7 @@ export default function Projects() {
           {/* Empty State */}
           {filteredProjects.length === 0 && (
             <div className="text-center py-20">
-              <p className="text-neutral-600 font-mono text-sm">
+              <p className="text-neutral-400 font-mono text-sm">
                 No projects found in this category
               </p>
             </div>
@@ -399,7 +432,7 @@ export default function Projects() {
               <h2 className="font-extrabold text-2xl sm:text-3xl tracking-tight mb-3">
                 Let's Build Something Together
               </h2>
-              <p className="text-neutral-600 mb-6 max-w-lg mx-auto">
+              <p className="text-neutral-400 mb-6 max-w-lg mx-auto">
                 Have a project in mind? I'm always open to discussing new
                 opportunities and collaborations.
               </p>
